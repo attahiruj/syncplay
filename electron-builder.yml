@@ -1,0 +1,12 @@
+appId: com.attahiruj.syncplay
+productName: SyncPlay
+files:
+  - "dist/**"
+  - "src/renderer/**"
+extraResources: []
+mac:
+  category: public.app-category.video
+win:
+  target: nsis
+linux:
+  target: AppImage

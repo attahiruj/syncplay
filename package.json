@@ -1,0 +1,35 @@
+{
+  "name": "syncplay",
+  "version": "1.0.0",
+  "description": "A simple app to sync video playback across multiple devices using vlc",
+  "author": "Attahiru Jibril",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/src/main/app.js",
+  "scripts": {
+    "build:main": "tsc -p tsconfig.json",
+    "dev": "concurrently -k \"tsc -w\" \"electron .\"",
+    "start": "electron .",
+    "start:second": "electron . --second-instance",
+    "dev:second": "concurrently -k \"tsc -w\" \"electron . --second-instance\"",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "keywords": [],
+  "dependencies": {
+    "@richienb/vlc": "^3.0.2",
+    "electron": "^37.3.1",
+    "firebase": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "nanoid": "^5.0.7",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.4",
+    "concurrently": "^8.2.2",
+    "electron-builder": "^25.1.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.8"
+  }
+}
