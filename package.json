@@ -9,25 +9,35 @@
   "scripts": {
     "build:main": "tsc -p tsconfig.json",
     "dev": "concurrently -k \"tsc -w\" \"electron .\"",
-    "start": "electron .",
+    "start": "electron-forge start",
     "start:second": "electron . --second-instance",
     "dev:second": "concurrently -k \"tsc -w\" \"electron . --second-instance\"",
     "pack": "electron-builder --dir",
-    "dist": "electron-builder"
+    "dist": "electron-builder",
+    "package": "electron-forge package",
+    "make": "electron-forge make"
   },
   "keywords": [],
   "dependencies": {
     "@richienb/vlc": "^3.0.2",
-    "electron": "^37.3.1",
-    "firebase": "^12.1.0",
     "dotenv": "^16.4.5",
+    "electron-squirrel-startup": "^1.0.1",
+    "firebase": "^12.1.0",
     "nanoid": "^5.0.7",
     "zod": "^3.23.8"
   },
   "devDependencies": {
+    "@electron-forge/cli": "^7.8.3",
+    "@electron-forge/maker-deb": "^7.8.3",
+    "@electron-forge/maker-rpm": "^7.8.3",
+    "@electron-forge/maker-squirrel": "^7.8.3",
+    "@electron-forge/maker-zip": "^7.8.3",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.8.3",
+    "@electron-forge/plugin-fuses": "^7.8.3",
+    "@electron/fuses": "^1.8.0",
     "@types/node": "^22.5.4",
     "concurrently": "^8.2.2",
-    "electron-builder": "^25.1.8",
+    "electron": "^37.3.1",
     "ts-node": "^10.9.2",
     "typescript": "^5.6.2",
     "vite": "^5.4.8"
